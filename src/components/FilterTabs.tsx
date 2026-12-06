@@ -1,4 +1,4 @@
-import { Category } from '../types/portfolio';
+import type { Category } from '../types/portfolio';
 
 interface FilterTabsProps {
   selectedCategory: Category | 'all';

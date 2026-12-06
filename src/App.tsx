@@ -21,7 +21,7 @@ function App() {
         <p className="mt-6 max-w-2xl leading-7 text-neutral-400">
           {portfolioData.profile.bio}
         </p>
-        <p className="mt-8 text-sm text-neutral-500">
+        <p className="mt-8 text-sm text-neutral-400">
           {portfolioData.projects.length} proyek · Fokus pada{' '}
           {portfolioData.profile.focusAreas.join(', ')}
         </p>

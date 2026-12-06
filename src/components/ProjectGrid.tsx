@@ -1,5 +1,5 @@
 // Komponen ProjectGrid: Menampilkan grid kartu proyek
-import { Project } from '../types/portfolio';
+import type { Project } from '../types/portfolio';
 
 interface ProjectGridProps {
   projects: Project[];

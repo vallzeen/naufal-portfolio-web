@@ -1,5 +1,3 @@
-import { useState, useEffect } from 'react';
-
 interface ThemeToggleProps {
   isDark: boolean;
   onToggle: () => void;

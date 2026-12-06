@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ContactInfo } from '../types/portfolio';
+import type { ContactInfo } from '../types/portfolio';
 
 interface ContactSectionProps {
   contactInfo: ContactInfo;
