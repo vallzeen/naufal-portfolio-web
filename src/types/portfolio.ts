@@ -9,11 +9,17 @@ export interface SocialLink {
   icon: 'github' | 'instagram' | 'email';
 }
 
-export interface ContactInfo {
+export interface ProfileContactInfo {
   github: SocialLink;
   instagram: SocialLink;
   email: SocialLink;
   avatar: string;
+}
+
+export interface ContactInfo {
+  github: string;
+  instagram: string;
+  email: string;
 }
 
 export interface Profile {
@@ -22,7 +28,7 @@ export interface Profile {
   institution: string;
   focusAreas: string[];
   bio: string;
-  contact: ContactInfo;
+  contact: ProfileContactInfo;
 }
 
 export interface InternshipAsset {
@@ -37,9 +43,9 @@ export interface InternshipDetail {
   company: string;
   technicalDetails: string;
   bdvResults: {
-    leakedOil: number; // kV
+    leakedOil: number;
     leakedOilCategory: string;
-    purifiedOil: number; // kV
+    purifiedOil: number;
     purifiedOilCategory: string;
     standard: string;
   };
@@ -57,17 +63,36 @@ export interface ProjectAsset {
 export interface Project {
   id: string;
   title: string;
-  category: string;
+  category: Category;
+  categoryLabel: string;
   year: number;
   achievements?: string[];
   description: string;
   technicalStack: string[];
   assets: ProjectAsset;
   featured?: boolean;
+  technologies: string[];
+  thumbnail: string;
+  images: string[];
+  hkiCertified?: boolean;
+  hkiPdf?: string;
+  specifications: Specification[];
 }
 
 export interface PortfolioData {
   profile: Profile;
   internship: InternshipDetail;
   projects: Project[];
+}
+
+export type Category =
+  | 'iot'
+  | 'hardware'
+  | 'internship'
+  | 'programming'
+  | 'community';
+
+export interface Specification {
+  label: string;
+  value: string;
 }

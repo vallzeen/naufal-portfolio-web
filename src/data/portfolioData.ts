@@ -2,7 +2,7 @@
  * Data portofolio terpusat untuk Naufal Zanuar Fadlillah.
  * Semua informasi faktual bersumber dari spesifikasi proyek.
  */
-import type { PortfolioData } from '../types/portfolio';
+import type { ContactInfo, PortfolioData } from '../types/portfolio';
 
 export const portfolioData: PortfolioData = {
   profile: {
@@ -60,7 +60,8 @@ export const portfolioData: PortfolioData = {
     {
       id: 'robot-pemadam-api',
       title: 'Robot Pintar Pemadam Api Kebakaran Berbasis Multi Sensor',
-      category: 'Robotics & Hardware',
+      category: 'hardware',
+      categoryLabel: 'Robotics & Hardware',
       year: 2025,
       achievements: [
         'Terdaftar Hak Kekayaan Intelektual (HKI) Kemenkumham No. EC002026066073 (Nomor Pencatatan 001235301, Pemegang Hak Cipta: LPPM ITK)',
@@ -75,20 +76,43 @@ export const portfolioData: PortfolioData = {
         'Driver Motor L298N',
         'Suplai Baterai Ganda 12V',
       ],
+      technologies: [
+        'Mikrokontroler Arduino Uno (C++)',
+        '3× Flame Sensor (pin A0–A2)',
+        'Pompa air dengan Relay (pin digital 4)',
+        'Motor Servo MG90S untuk mengarahkan semprotan',
+        'Driver Motor L298N',
+        'Suplai Baterai Ganda 12V',
+      ],
       assets: {
         main: '/assets/transduser/robot-pemadam-api.jpg',
         documents: ['/assets/transduser/sertifikat-hki-robot.pdf'],
       },
+      thumbnail: '/assets/transduser/robot-pemadam-api.jpg',
+      images: ['/assets/transduser/robot-pemadam-api.jpg'],
+      hkiCertified: true,
+      hkiPdf: '/assets/transduser/sertifikat-hki-robot.pdf',
+      specifications: [{ label: 'Tahun', value: '2025' }],
       featured: true,
     },
     {
       id: 'nectadry',
       title: 'Nectadry — Alat Penurun Kadar Air Madu Otomatis',
-      category: 'Embedded & KKN',
+      category: 'community',
+      categoryLabel: 'Embedded & KKN',
       year: 2025,
       description:
         'Dikembangkan untuk Kelompok 7J KKN Kampung Lebah Madu Madsant. Alat berdimensi 25×25×50 cm dengan rangka besi dan tutup kaca akrilik transparan. Menurunkan kadar air madu hingga kisaran ideal 18–20% (terukur via honey refractometer) tanpa merusak enzim dan nutrisi madu.',
       technicalStack: [
+        'Mikrokontroler Arduino',
+        'Sensor Suhu & Kelembapan',
+        'Heater Pad',
+        'Kipas DC',
+        'Dehumidifier',
+        'Layar LCD Digital Real-time',
+        'Rangka Besi + Tutup Kaca Akrilik Transparan (25×25×50 cm)',
+      ],
+      technologies: [
         'Mikrokontroler Arduino',
         'Sensor Suhu & Kelembapan',
         'Heater Pad',
@@ -105,12 +129,21 @@ export const portfolioData: PortfolioData = {
           '/assets/kkn/nectadry-4.jpg',
         ],
       },
+      thumbnail: '/assets/kkn/nectadry-1.jpg',
+      images: [
+        '/assets/kkn/nectadry-1.jpg',
+        '/assets/kkn/nectadry-2.jpg',
+        '/assets/kkn/nectadry-3.jpg',
+        '/assets/kkn/nectadry-4.jpg',
+      ],
+      specifications: [{ label: 'Tahun', value: '2025' }],
       featured: true,
     },
     {
       id: 'wsn-iot-forest-fire',
       title: 'Sistem Deteksi Dini Kebakaran Hutan Berbasis WSN dan IoT',
-      category: 'IoT & Telemetry',
+      category: 'iot',
+      categoryLabel: 'IoT & Telemetry',
       year: 2025,
       description:
         'Node sensor jarak jauh berbasis LoRa dengan sensor DHT22 (suhu & kelembapan) dan MQ-2 (asap/gas), terhubung ke gateway ESP32 yang mengirim data via protokol MQTT ke dashboard ThingsBoard secara real-time.',
@@ -122,15 +155,27 @@ export const portfolioData: PortfolioData = {
         'Protokol MQTT',
         'Dashboard ThingsBoard (Real-time)',
       ],
+      technologies: [
+        'LoRa (Long Range) untuk komunikasi jarak jauh',
+        'Sensor DHT22 (Suhu & Kelembapan)',
+        'Sensor MQ-2 (Asap/Gas)',
+        'Gateway ESP32',
+        'Protokol MQTT',
+        'Dashboard ThingsBoard (Real-time)',
+      ],
       assets: {
         dashboard: '/assets/wsn-iot/dashboard-thingsboard.jpg',
       },
+      thumbnail: '/assets/wsn-iot/dashboard-thingsboard.jpg',
+      images: ['/assets/wsn-iot/dashboard-thingsboard.jpg'],
+      specifications: [{ label: 'Tahun', value: '2025' }],
       featured: true,
     },
     {
       id: 'smart-door-lock',
       title: 'Sistem Kendali Pintu Otomatis Berbasis Solenoid Door Lock & Google Assistant',
-      category: 'Smart Home & IoT',
+      category: 'iot',
+      categoryLabel: 'Smart Home & IoT',
       year: 2024,
       description:
         'Sistem kendali pintu berbasis suara dengan logging aktivitas real-time. Terintegrasi dengan Google Assistant untuk perintah suara, serta mencatat buka-tutup pintu ke Telegram dan Google Spreadsheets.',
@@ -144,10 +189,30 @@ export const portfolioData: PortfolioData = {
         'Telegram Bot (Logging)',
         'Google Spreadsheets (Logging)',
       ],
+      technologies: [
+        'Mikrokontroler ESP32/NodeMCU',
+        'Relay',
+        'Solenoid Door Lock',
+        'Push Button',
+        'LED & Buzzer',
+        'Google Assistant (Voice Control)',
+        'Telegram Bot (Logging)',
+        'Google Spreadsheets (Logging)',
+      ],
       assets: {
         main: '/assets/pemrograman-peralatan/smart-door-lock.jpg',
       },
+      thumbnail: '/assets/pemrograman-peralatan/smart-door-lock.jpg',
+      images: ['/assets/pemrograman-peralatan/smart-door-lock.jpg'],
+      specifications: [{ label: 'Tahun', value: '2024' }],
       featured: false,
     },
   ],
+};
+
+export const projects = portfolioData.projects;
+export const contactInfo: ContactInfo = {
+  github: portfolioData.profile.contact.github.url,
+  instagram: portfolioData.profile.contact.instagram.url,
+  email: portfolioData.profile.contact.email.label,
 };
