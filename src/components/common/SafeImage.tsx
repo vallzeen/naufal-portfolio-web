@@ -30,7 +30,7 @@ export function SafeImage({
 
   return (
     <div
-      className={`relative block w-full overflow-hidden bg-slate-100 ${wrapperClassName}`}
+      className={`relative block w-full overflow-hidden bg-slate-100 dark:bg-slate-800 ${wrapperClassName}`}
       style={{ aspectRatio }}
     >
       <img

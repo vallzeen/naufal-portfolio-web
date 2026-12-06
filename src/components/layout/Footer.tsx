@@ -84,7 +84,7 @@ export function Footer({
           {/* Identity & Institution */}
           <div className="space-y-1.5">
             <div className="flex items-center gap-2.5">
-              <span className="inline-flex h-6 w-6 items-center justify-center rounded-md border border-sky-500/30 bg-sky-500/10 font-mono text-[10px] font-bold text-sky-600 dark:border-cyan-400/30 dark:bg-cyan-400/10 dark:text-cyan-300">
+              <span className="inline-flex h-6 w-6 items-center justify-center rounded-md border border-indigo-200 bg-indigo-50 font-mono text-[10px] font-bold text-indigo-700 dark:border-cyan-400/30 dark:bg-cyan-400/10 dark:text-cyan-300">
                 NZF
               </span>
               <span className="text-sm font-semibold tracking-tight text-slate-900 dark:text-slate-100">
@@ -123,7 +123,7 @@ export function Footer({
           <p>
             &copy; {currentYear} <span className="font-medium text-slate-700 dark:text-slate-200">{profile.name}</span>. Hak cipta dilindungi.
           </p>
-          <p className="font-mono text-[11px] text-slate-400 dark:text-slate-500">
+          <p className="font-mono text-[11px] text-slate-600 dark:text-slate-500">
             Embedded Systems · IoT · Industrial Power Maintenance
           </p>
         </div>

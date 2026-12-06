@@ -12,7 +12,7 @@ export function ProjectGrid({ projects, onProjectSelect }: ProjectGridProps) {
       {projects.map((project) => (
         <div
           key={project.id}
-          className="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer"
+          className="group cursor-pointer overflow-hidden rounded-2xl border border-slate-300/80 bg-white shadow-md transition-all duration-300 hover:border-indigo-300 hover:shadow-lg dark:border-slate-700 dark:bg-slate-800 dark:shadow-sm dark:hover:border-cyan-400/50 dark:hover:shadow-md"
           onClick={() => onProjectSelect(project)}
         >
           {/* Thumbnail */}
@@ -24,7 +24,7 @@ export function ProjectGrid({ projects, onProjectSelect }: ProjectGridProps) {
               loading="lazy"
             />
             {project.hkiCertified && (
-              <div className="absolute top-3 right-3 bg-amber-500 text-white px-3 py-1 rounded-full text-xs font-medium shadow-md">
+              <div className="absolute top-3 right-3 rounded-full border border-amber-300 bg-amber-100 px-3 py-1 text-xs font-medium text-amber-900 shadow-sm dark:border-amber-700 dark:bg-amber-950 dark:text-amber-200">
                 Terdaftar HKI
               </div>
             )}
@@ -44,7 +44,7 @@ export function ProjectGrid({ projects, onProjectSelect }: ProjectGridProps) {
               {project.technologies.map((tech) => (
                 <span
                   key={tech}
-                  className="px-2 py-1 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs rounded-md"
+                  className="rounded-md border border-slate-300 bg-slate-100 px-2 py-1 text-xs font-medium text-slate-800 dark:border-slate-600 dark:bg-slate-700 dark:font-normal dark:text-slate-200"
                 >
                   {tech}
                 </span>

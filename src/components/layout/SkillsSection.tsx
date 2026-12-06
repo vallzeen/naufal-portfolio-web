@@ -219,7 +219,7 @@ export function SkillsSection({
               className="mt-4 text-2xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white"
             >
               Arsitektur Keahlian{' '}
-              <span className="text-sky-600 dark:text-cyan-400">Embedded, Power &amp; IoT</span>
+              <span className="text-indigo-700 dark:text-cyan-400">Embedded, Power &amp; IoT</span>
             </h2>
           </div>
 
@@ -242,7 +242,7 @@ export function SkillsSection({
                   <span className="font-mono text-[11px] font-semibold tracking-wider text-sky-700 dark:text-cyan-300">
                     {category.code}
                   </span>
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-sky-500/25 bg-sky-500/10 text-sky-600 dark:border-cyan-400/25 dark:bg-cyan-400/10 dark:text-cyan-300">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-indigo-200 bg-indigo-50 text-indigo-700 dark:border-cyan-400/25 dark:bg-cyan-400/10 dark:text-cyan-300">
                     <CategoryIcon type={category.icon} />
                   </div>
                 </div>
@@ -260,7 +260,7 @@ export function SkillsSection({
                   {category.skills.map((skill) => (
                     <li
                       key={skill.name}
-                      className="rounded-xl border border-slate-200/90 bg-slate-50/85 p-3.5 transition-colors hover:border-sky-500/40 dark:border-slate-800 dark:bg-slate-950/65 dark:hover:border-cyan-400/40"
+                      className="rounded-xl border border-slate-300/80 bg-slate-50/85 p-3.5 shadow-md transition-all hover:border-indigo-300 hover:shadow-lg dark:border-slate-800 dark:bg-slate-950/65 dark:shadow-sm dark:hover:border-cyan-400/40 dark:hover:shadow-md"
                     >
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <span className="text-sm font-semibold text-slate-900 dark:text-slate-100">
@@ -280,14 +280,14 @@ export function SkillsSection({
 
               {/* Supporting Ecosystem Chips */}
               <div className="mt-6 border-t border-slate-200/80 pt-4 dark:border-slate-800/80">
-                <p className="mb-2.5 font-mono text-[10px] font-semibold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+                <p className="mb-2.5 font-mono text-[10px] font-semibold uppercase tracking-widest text-slate-600 dark:text-slate-500">
                   Perangkat &amp; Ekosistem Pendukung
                 </p>
                 <div className="flex flex-wrap gap-1.5">
                   {category.supportingTools.map((tool) => (
                     <span
                       key={tool}
-                      className="rounded-md border border-slate-200 bg-white px-2 py-0.5 font-mono text-[11px] text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+                      className="rounded-md border border-slate-300 bg-white px-2 py-0.5 font-mono text-[11px] text-slate-800 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
                     >
                       {tool}
                     </span>

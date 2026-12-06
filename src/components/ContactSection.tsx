@@ -30,7 +30,7 @@ const ContactSection = ({ contactInfo }: ContactSectionProps) => {
   };
 
   return (
-    <section className="py-16 px-6 bg-white dark:bg-gray-800 transition-colors duration-300">
+    <section className="border-y border-slate-200 bg-slate-50 px-6 py-16 transition-colors duration-300 dark:border-slate-700 dark:bg-gray-800">
       <div className="max-w-4xl mx-auto text-center">
         <h2 className="text-3xl font-bold mb-8 text-gray-900 dark:text-white">
           Hubungi Saya
@@ -41,11 +41,11 @@ const ContactSection = ({ contactInfo }: ContactSectionProps) => {
             href={contactInfo.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="group flex items-center gap-3 px-6 py-3 bg-gray-100 dark:bg-gray-700 hover:bg-blue-100 dark:hover:bg-blue-900 rounded-lg transition-all duration-300"
+            className="group flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-6 py-3 text-slate-800 shadow-sm transition-all duration-300 hover:border-indigo-300 hover:bg-slate-100 dark:border-slate-600 dark:bg-gray-700 dark:text-slate-100 dark:hover:border-cyan-400/50 dark:hover:bg-blue-900"
             aria-label="GitHub Profile"
           >
             <svg
-              className="w-6 h-6 text-gray-600 dark:text-gray-300 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors"
+              className="h-6 w-6 text-slate-600 transition-colors group-hover:text-indigo-600 dark:text-gray-300 dark:group-hover:text-blue-400"
               fill="currentColor"
               viewBox="0 0 24 24"
               aria-hidden="true"
@@ -61,11 +61,11 @@ const ContactSection = ({ contactInfo }: ContactSectionProps) => {
             href={contactInfo.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            className="group flex items-center gap-3 px-6 py-3 bg-gray-100 dark:bg-gray-700 hover:bg-pink-100 dark:hover:bg-pink-900 rounded-lg transition-all duration-300"
+            className="group flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-6 py-3 text-slate-800 shadow-sm transition-all duration-300 hover:border-pink-300 hover:bg-pink-50 dark:border-slate-600 dark:bg-gray-700 dark:text-slate-100 dark:hover:border-pink-400/50 dark:hover:bg-pink-900"
             aria-label="Instagram Profile"
           >
             <svg
-              className="w-6 h-6 text-gray-600 dark:text-gray-300 group-hover:text-pink-600 dark:group-hover:text-pink-400 transition-colors"
+              className="h-6 w-6 text-slate-600 transition-colors group-hover:text-pink-600 dark:text-gray-300 dark:group-hover:text-pink-400"
               fill="currentColor"
               viewBox="0 0 24 24"
               aria-hidden="true"
@@ -85,7 +85,7 @@ const ContactSection = ({ contactInfo }: ContactSectionProps) => {
           
           <button
             onClick={() => copyToClipboard(contactInfo.email)}
-            className="group relative flex items-center gap-3 px-6 py-3 bg-blue-600 hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 text-white rounded-lg transition-all duration-300 shadow-lg hover:shadow-xl"
+            className="group relative flex w-full max-w-full flex-wrap items-center justify-center gap-3 rounded-lg bg-indigo-600 px-4 py-3 text-white shadow-sm transition-all duration-300 hover:bg-indigo-700 hover:shadow-md dark:bg-blue-600 dark:hover:bg-blue-500 sm:w-auto sm:px-6"
             aria-label="Salin email"
           >
             <svg
@@ -102,7 +102,9 @@ const ContactSection = ({ contactInfo }: ContactSectionProps) => {
                 d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"
               />
             </svg>
-            <span className="text-lg font-medium">{contactInfo.email}</span>
+            <span className="min-w-0 break-all text-base font-medium sm:text-lg">
+              {contactInfo.email}
+            </span>
             <svg
               className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300"
               fill="none"

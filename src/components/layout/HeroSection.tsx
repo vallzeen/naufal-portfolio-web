@@ -120,7 +120,7 @@ export function HeroSection({
               <a
                 href={projectsHref}
                 onClick={handleViewProjectsClick}
-                className="group inline-flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-sky-600 to-cyan-600 px-6 py-3.5 text-sm font-semibold text-white shadow-md shadow-sky-500/20 transition-all duration-200 hover:-translate-y-0.5 hover:from-sky-500 hover:to-cyan-500 hover:shadow-lg hover:shadow-cyan-500/25 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 dark:from-sky-500 dark:to-cyan-500 dark:text-slate-950 dark:font-bold dark:focus-visible:ring-offset-slate-950"
+                className="group inline-flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-indigo-700 to-indigo-600 px-6 py-3.5 text-sm font-semibold text-white shadow-md shadow-indigo-500/20 transition-all duration-200 hover:-translate-y-0.5 hover:from-indigo-600 hover:to-indigo-500 hover:shadow-lg hover:shadow-indigo-500/25 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:from-sky-500 dark:to-cyan-500 dark:text-slate-950 dark:font-bold dark:focus-visible:ring-offset-slate-950"
               >
                 <span>Lihat Proyek</span>
                 <svg
@@ -145,7 +145,7 @@ export function HeroSection({
                 className="group inline-flex items-center justify-center gap-2.5 rounded-xl border border-slate-300 bg-white/90 px-6 py-3.5 text-sm font-semibold text-slate-800 shadow-xs backdrop-blur-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-500/50 hover:text-sky-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 dark:border-slate-700 dark:bg-slate-900/90 dark:text-slate-100 dark:hover:border-cyan-400/60 dark:hover:text-cyan-300 dark:focus-visible:ring-offset-slate-950"
               >
                 <svg
-                  className="h-4 w-4 text-slate-700 transition-colors group-hover:text-sky-600 dark:text-slate-300 dark:group-hover:text-cyan-300"
+                  className="h-4 w-4 text-slate-700 transition-colors group-hover:text-indigo-700 dark:text-slate-300 dark:group-hover:text-cyan-300"
                   viewBox="0 0 24 24"
                   fill="currentColor"
                   aria-hidden="true"
@@ -158,7 +158,7 @@ export function HeroSection({
                 </svg>
                 <span>GitHub {profile.contact.github.label}</span>
                 <svg
-                  className="h-3.5 w-3.5 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-sky-600 dark:group-hover:text-cyan-300"
+                  className="h-3.5 w-3.5 text-slate-500 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-indigo-700 dark:text-slate-400 dark:group-hover:text-cyan-300"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -181,7 +181,7 @@ export function HeroSection({
                 </dt>
                 <dd className="mt-1 font-mono text-xl font-bold text-slate-900 sm:text-2xl dark:text-white">
                   0{portfolioData.projects.length}
-                  <span className="ml-1 text-xs font-normal text-sky-600 dark:text-cyan-400">
+                  <span className="ml-1 text-xs font-normal text-indigo-700 dark:text-cyan-400">
                     Unit
                   </span>
                 </dd>
@@ -192,7 +192,7 @@ export function HeroSection({
                 </dt>
                 <dd className="mt-1 font-mono text-xl font-bold text-slate-900 sm:text-2xl dark:text-white">
                   0{hkiCount}
-                  <span className="ml-1 text-xs font-normal text-sky-600 dark:text-cyan-400">
+                  <span className="ml-1 text-xs font-normal text-indigo-700 dark:text-cyan-400">
                     Terdaftar
                   </span>
                 </dd>
@@ -203,7 +203,7 @@ export function HeroSection({
                 </dt>
                 <dd className="mt-1 font-mono text-xl font-bold text-slate-900 sm:text-2xl dark:text-white">
                   53,8
-                  <span className="ml-1 text-xs font-normal text-sky-600 dark:text-cyan-400">
+                  <span className="ml-1 text-xs font-normal text-indigo-700 dark:text-cyan-400">
                     kV BDV
                   </span>
                 </dd>
@@ -246,7 +246,7 @@ export function HeroSection({
                     <span className="h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true" />
                     ENG.PROFILE // ITK
                   </span>
-                  <span className="text-sky-600 dark:text-cyan-400">11/0.525 kV · MCU</span>
+                  <span className="text-indigo-700 dark:text-cyan-400">11/0.525 kV · MCU</span>
                 </div>
 
                 {/* Portrait Image Container */}

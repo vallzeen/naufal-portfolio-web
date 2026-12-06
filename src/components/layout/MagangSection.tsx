@@ -90,7 +90,7 @@ export function MagangSection({
             className="mt-4 text-2xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white"
           >
             {internship.company}{' '}
-            <span className="text-sky-600 dark:text-cyan-400">
+            <span className="text-indigo-700 dark:text-cyan-400">
               — Pabrik 4 (Trafo 02-TR-321 11/0.525 kV)
             </span>
           </h2>
@@ -177,7 +177,7 @@ export function MagangSection({
                 {/* Dual Metric Cards */}
                 <div className="mt-5 grid gap-4 sm:grid-cols-2">
                   {/* Metric 1: Leaked Oil (9,8 kV) */}
-                  <div className="rounded-xl border border-rose-500/30 bg-white p-4 shadow-2xs dark:border-rose-500/30 dark:bg-slate-900/90">
+                  <div className="rounded-xl border border-rose-500/30 bg-white p-4 shadow-sm dark:border-rose-500/30 dark:bg-slate-900/90">
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-rose-600 dark:text-rose-400">
                         BDV Oli Rembes
@@ -189,7 +189,7 @@ export function MagangSection({
                       <span className="font-mono text-3xl font-extrabold tracking-tight text-rose-600 dark:text-rose-400">
                         {formatDecimalId(bdvResults.leakedOil)}
                       </span>
-                      <span className="font-mono text-sm font-bold text-rose-600/80 dark:text-rose-400/80">
+                      <span                       className="font-mono text-sm font-bold text-rose-700 dark:text-rose-400">
                         kV
                       </span>
                     </div>
@@ -211,14 +211,14 @@ export function MagangSection({
 
                     <p className="mt-2.5 font-mono text-xs font-medium text-slate-600 dark:text-slate-300">
                       Kategori:{' '}
-                      <span className="font-semibold text-rose-600 dark:text-rose-400">
+                      <span                       className="font-semibold text-rose-700 dark:text-rose-400">
                         {bdvResults.leakedOilCategory}
                       </span>
                     </p>
                   </div>
 
                   {/* Metric 2: Purified Oil (53,8 kV) */}
-                  <div className="rounded-xl border border-cyan-500/40 bg-white p-4 shadow-2xs dark:border-cyan-400/35 dark:bg-slate-900/90">
+                  <div className="rounded-xl border border-cyan-500/40 bg-white p-4 shadow-sm dark:border-cyan-400/35 dark:bg-slate-900/90">
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-sky-700 dark:text-cyan-300">
                         BDV Oli Purifikasi
@@ -229,10 +229,10 @@ export function MagangSection({
                     </div>
 
                     <div className="mt-2 flex items-baseline gap-1.5">
-                      <span className="font-mono text-3xl font-extrabold tracking-tight text-sky-600 dark:text-cyan-300">
+                      <span                       className="font-mono text-3xl font-extrabold tracking-tight text-indigo-700 dark:text-cyan-300">
                         {formatDecimalId(bdvResults.purifiedOil)}
                       </span>
-                      <span className="font-mono text-sm font-bold text-sky-600/80 dark:text-cyan-300/80">
+                      <span className="font-mono text-sm font-bold text-indigo-700 dark:text-cyan-300">
                         kV
                       </span>
                     </div>
@@ -254,7 +254,7 @@ export function MagangSection({
 
                     <p className="mt-2.5 font-mono text-xs font-medium text-slate-600 dark:text-slate-300">
                       Kategori:{' '}
-                      <span className="font-semibold text-emerald-600 dark:text-emerald-400">
+                      <span                       className="font-semibold text-emerald-700 dark:text-emerald-400">
                         {bdvResults.purifiedOilCategory} ({bdvResults.standard})
                       </span>
                     </p>
@@ -262,7 +262,7 @@ export function MagangSection({
                 </div>
 
                 {/* Scale Reference Footer */}
-                <div className="mt-3 flex items-center justify-between font-mono text-[10px] text-slate-400 dark:text-slate-500">
+                <div className="mt-3 flex items-center justify-between font-mono text-[10px] text-slate-600 dark:text-slate-500">
                   <span>0 kV</span>
                   <span>Ambang Kritis &lt; 30 kV</span>
                   <span>Skala Uji {MAX_BDV_SCALE_KV} kV</span>
@@ -302,7 +302,7 @@ export function MagangSection({
                   href={certificateUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-2.5 rounded-xl bg-gradient-to-r from-sky-600 to-cyan-600 px-5 py-3 text-sm font-semibold text-white shadow-sm shadow-sky-500/20 transition-all duration-200 hover:-translate-y-0.5 hover:from-sky-500 hover:to-cyan-500 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 dark:from-sky-500 dark:to-cyan-500 dark:text-slate-950 dark:font-bold"
+                  className="group inline-flex items-center gap-2.5 rounded-xl bg-gradient-to-r from-indigo-700 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-sm shadow-indigo-500/20 transition-all duration-200 hover:-translate-y-0.5 hover:from-indigo-600 hover:to-indigo-500 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 dark:from-sky-500 dark:to-cyan-500 dark:text-slate-950 dark:font-bold"
                 >
                   <svg
                     className="h-4 w-4"
@@ -400,7 +400,7 @@ export function MagangSection({
                 </div>
               </button>
 
-              <p className="mt-2.5 px-1 text-xs text-slate-500 dark:text-slate-400">
+              <p className="mt-2.5 px-1 text-xs text-slate-600 dark:text-slate-400">
                 Klik poster untuk melihat diagram hasil investigasi seal bushing dan tabel pengujian{' '}
                 <span className="font-mono font-medium text-slate-700 dark:text-slate-300">
                   {bdvResults.standard}
@@ -419,15 +419,15 @@ export function MagangSection({
           aria-modal="true"
           aria-label="Pratinjau Penuh Poster Kerja Praktik PT. Pupuk Kalimantan Timur"
           onClick={() => setPosterModalOpen(false)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/85 p-4 backdrop-blur-md sm:p-6"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 p-4 backdrop-blur-md sm:p-6 dark:bg-slate-950/85"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-slate-700/80 bg-slate-900 shadow-2xl"
+            className="relative flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white text-slate-900 shadow-2xl dark:border-slate-700/80 dark:bg-slate-900 dark:text-slate-100"
           >
-            <div className="flex items-center justify-between border-b border-slate-800 px-4 py-3 sm:px-6">
+            <div className="flex items-center justify-between border-b border-slate-200 px-4 py-3 sm:px-6 dark:border-slate-800">
               <div className="min-w-0 pr-4">
-                <p className="truncate font-mono text-xs font-semibold text-cyan-300">
+                <p className="truncate font-mono text-xs font-semibold text-indigo-700 dark:text-cyan-300">
                   POSTER KP · PT. PUPUK KALIMANTAN TIMUR (TRAFO 02-TR-321)
                 </p>
               </div>
@@ -436,7 +436,7 @@ export function MagangSection({
                   href={posterUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-lg border border-slate-700 bg-slate-800 px-3 py-1.5 font-mono text-xs font-medium text-slate-200 transition-colors hover:border-cyan-400/50 hover:text-cyan-300"
+                  className="rounded-lg border border-slate-200 bg-slate-100 px-3 py-1.5 font-mono text-xs font-medium text-slate-700 transition-colors hover:border-indigo-300 hover:text-indigo-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-cyan-400/50 dark:hover:text-cyan-300"
                 >
                   Tab Baru
                 </a>
@@ -444,7 +444,7 @@ export function MagangSection({
                   type="button"
                   onClick={() => setPosterModalOpen(false)}
                   aria-label="Tutup pratinjau poster"
-                  className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-700 bg-slate-800 text-slate-300 transition-colors hover:border-rose-500/50 hover:text-white"
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-slate-200 bg-slate-100 text-slate-700 transition-colors hover:border-rose-400 hover:text-rose-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:border-rose-500/50 dark:hover:text-white"
                 >
                   <svg
                     className="h-4 w-4"
@@ -463,7 +463,7 @@ export function MagangSection({
               </div>
             </div>
 
-            <div className="overflow-y-auto p-3 sm:p-5">
+            <div className="overflow-y-auto bg-slate-50 p-3 sm:p-5 dark:bg-slate-950">
               <img
                 src={posterUrl}
                 alt="Poster Kerja Praktik Analisis Trafo 02-TR-321 ukuran penuh"

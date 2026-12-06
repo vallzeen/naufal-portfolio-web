@@ -134,7 +134,7 @@ export function Navbar({
           className="group flex items-center gap-3 focus:outline-none"
           aria-label={`${portfolioData.profile.name} — Kembali ke atas`}
         >
-          <div className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-sky-500/30 bg-gradient-to-br from-sky-500/15 via-cyan-500/10 to-slate-900/5 text-sky-600 shadow-inner transition-colors group-hover:border-cyan-400/60 dark:border-cyan-400/30 dark:from-sky-500/20 dark:via-cyan-400/10 dark:to-slate-900 dark:text-cyan-300">
+          <div className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-indigo-200 bg-gradient-to-br from-indigo-100 via-cyan-50 to-white text-indigo-700 shadow-inner transition-colors group-hover:border-indigo-400 dark:border-cyan-400/30 dark:from-sky-500/20 dark:via-cyan-400/10 dark:to-slate-900 dark:text-cyan-300">
             <span className="font-mono text-xs font-bold tracking-tighter">NZF</span>
             <span
               className="absolute -top-0.5 -right-0.5 h-2 w-2 rounded-full bg-cyan-500 ring-2 ring-slate-50 dark:bg-cyan-400 dark:ring-slate-950"
@@ -142,10 +142,10 @@ export function Navbar({
             />
           </div>
           <div className="flex flex-col">
-            <span className="text-sm font-semibold tracking-tight text-slate-900 transition-colors group-hover:text-sky-600 dark:text-slate-100 dark:group-hover:text-cyan-300">
+            <span className="text-sm font-semibold tracking-tight text-slate-900 transition-colors group-hover:text-indigo-700 dark:text-slate-100 dark:group-hover:text-cyan-300">
               {portfolioData.profile.name}
             </span>
-            <span className="hidden font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-slate-500 sm:block dark:text-slate-400">
+            <span className="hidden font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-slate-600 sm:block dark:text-slate-400">
               Electrical Eng · ITK
             </span>
           </div>
@@ -163,8 +163,8 @@ export function Navbar({
                 aria-current={isActive ? 'location' : undefined}
                 className={`relative rounded-lg px-3 py-1.5 text-sm font-medium transition-all duration-200 ${
                   isActive
-                    ? 'bg-sky-500/10 text-sky-700 dark:bg-cyan-400/12 dark:text-cyan-300'
-                    : 'text-slate-600 hover:bg-slate-200/60 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800/70 dark:hover:text-white'
+                    ? 'bg-indigo-100 text-indigo-800 dark:bg-cyan-400/12 dark:text-cyan-300'
+                    : 'text-slate-700 hover:bg-slate-200/60 hover:text-indigo-800 dark:text-slate-300 dark:hover:bg-slate-800/70 dark:hover:text-white'
                 }`}
               >
                 {item.label}
@@ -196,7 +196,7 @@ export function Navbar({
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-navigation-drawer"
             aria-label={mobileMenuOpen ? 'Tutup menu navigasi' : 'Buka menu navigasi'}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-300/80 bg-white/70 text-slate-700 transition-colors hover:border-sky-500/50 hover:text-sky-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500 md:hidden dark:border-slate-700/80 dark:bg-slate-900/70 dark:text-slate-200 dark:hover:border-cyan-400/50 dark:hover:text-cyan-300"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-300/80 bg-white/80 text-slate-700 transition-colors hover:border-indigo-400 hover:text-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 md:hidden dark:border-slate-700/80 dark:bg-slate-900/70 dark:text-slate-200 dark:hover:border-cyan-400/50 dark:hover:text-cyan-300 dark:focus-visible:ring-cyan-400"
           >
             {mobileMenuOpen ? (
               <svg
@@ -249,12 +249,12 @@ export function Navbar({
                   onClick={(e) => handleNavClick(e, item)}
                   className={`flex items-center justify-between rounded-lg px-3.5 py-2.5 text-sm font-medium transition-colors ${
                     isActive
-                      ? 'bg-sky-500/12 text-sky-700 dark:bg-cyan-400/12 dark:text-cyan-300'
-                      : 'text-slate-700 hover:bg-slate-200/70 dark:text-slate-300 dark:hover:bg-slate-800/70'
+                      ? 'bg-indigo-100 text-indigo-800 dark:bg-cyan-400/12 dark:text-cyan-300'
+                      : 'text-slate-700 hover:bg-slate-200/70 hover:text-indigo-800 dark:text-slate-300 dark:hover:bg-slate-800/70'
                   }`}
                 >
                   <span className="flex items-center gap-2.5">
-                    <span className="font-mono text-[11px] text-slate-400 dark:text-slate-500">
+                    <span className="font-mono text-[11px] text-slate-600 dark:text-slate-500">
                       0{idx + 1}
                     </span>
                     {item.label}
